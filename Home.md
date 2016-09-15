@@ -6,3 +6,4 @@ cd eigen
 git remote add github https://github.com/RobotLocomotion/eigen-mirror.git
 git push github master
 ```
+Do not clone a case-insensitive filesystem.
